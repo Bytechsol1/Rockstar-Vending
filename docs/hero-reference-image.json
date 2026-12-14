@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15",
+  "mode": "Built-in imagegen",
+  "savedFile": "public/images/machines/hero-reference.webp",
+  "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-2739f6bf-ba1b-49df-9fb3-f8f4e96700b8.png",
+  "prompts": [
+    "Use case: precise-object-edit. The attached image is a website design screenshot. Extract and reproduce ONLY the photographic scene occupying the right-hand hero panel, as a standalone finished website photograph with approximately square framing. Preserve that scene as closely as possible: tall black and yellow touchscreen vending machine on the left, its yellow 'Buy Here' header, the Rockstar Vending crown/palm/sunset logo on the black side cabinet at center, and the smiling adult woman with shoulder-length curly brown hair in a black blouse and trousers, black belt with gold buckle, tan shoulder bag, pointing at the touchscreen on the right. Keep the modern warmly lit venue background, hanging lights and plants, same camera angle and realistic proportions. The scene should fill the entire output edge to edge. Match the reference's composition and crop, including the machine extending beyond the lower edge and the woman's upper body down through her hip. Remove all webpage elements: no navigation, headline, copy, buttons, feature icons, filters, black left text panel or page borders. This is extracting the photo area, not making another website mockup. No Nevada Gold. Photorealistic.",
+    "Use case: compositing. Image 1 is the finished website hero photograph to edit. Image 2 is the exact approved Rockstar Vending logo. Change ONLY the logo printed on the center black cabinet panel: replace its current logo with the exact supplied logo from image 2, including crown, sunset, palm trees, star letterform, ROCKSTAR VENDING lettering and bottom ornament. Fit it naturally to the same panel, with the same perspective and a black background. Preserve every other part of image 1 unchanged: machine, woman, hand, bag, scene, lighting, camera, square composition. Do not crop or reposition the scene, add page UI, or introduce Nevada Gold."
+  ],
+  "reference": "User-provided hero design screenshot",
+  "logoInput": "public/images/rockstar-brand-reference.webp"
+}

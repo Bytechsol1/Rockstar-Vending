@@ -1,0 +1,21 @@
+{
+  "mode": "Built-in image_gen",
+  "intent": "Generate",
+  "transparentBackground": false,
+  "createdOn": "2026-12-12",
+  "purpose": "Neutral customer-support illustrations. Generic equipment examples, not actual Rockstar Vending installations.",
+  "prompts": [
+    {
+      "key": "support-machine-overview",
+      "prompt": "Use case: photorealistic-natural. Asset type: neutral customer-support visual reference for an informational website. Primary request: a clear documentary-style image of a generic unbranded self-service machine, showing where its screen, payment terminal, and dispensing tray are located. Subject: one slim matte charcoal rectangular kiosk, full height, in a slight three-quarter front view; inactive blank dark screen at eye level, small rectangular contactless payment terminal below to the right, recessed empty collection tray near the bottom, sturdy plinth. Backdrop: simple warm off-white studio wall and floor. Soft even natural light, believable functional industrial materials, restrained black and cream palette. Landscape 4:3 composition, centered with generous margin around the whole machine. This is an illustrative support reference, not a photograph of a particular business's equipment. No merchandise, no nicotine, no tobacco, no vape devices, no packages, no storefront, no branding, no promotional text, no sales claims, no glamorous lighting, no people, no watermark. Screen contains no advertisements or products."
+    },
+    {
+      "key": "support-payment-terminal",
+      "prompt": "Use case: photorealistic-natural. Asset type: neutral customer-support visual reference showing a machine payment terminal. Primary request: a clear close-up of a generic contactless payment terminal mounted on the front of a matte charcoal self-service machine. Subject: small black rectangular card reader, short blank inactive screen and recognizable simple contactless wave symbol, tactile numeric keypad below, brushed black mounting panel; no bank card and no hand. Composition: landscape 4:3, terminal centrally framed at a mild three-quarter angle, surrounding machine panel visible for context; sharp readable hardware details. Soft even daylight, warm off-white reflected light, subdued practical documentary photography. This image helps customers identify the terminal when reporting payment issues. No merchandise, nicotine, tobacco, vape devices, brand names, merchant logos, payment amount, receipts, personal details, instructions to purchase, sales copy, advertising, neon lighting, or watermark."
+    },
+    {
+      "key": "support-machine-id",
+      "prompt": "Use case: photorealistic-natural. Asset type: neutral customer-support visual reference for locating a machine identifier. Primary request: close-up documentary photo of an example identification label attached to a plain matte charcoal self-service machine panel. Subject: a small off-white rectangular adhesive equipment label with three clearly legible lines of black sans-serif text, exactly 'EXAMPLE' then 'MACHINE ID' then 'DEMO-001'. A subtle thin muted-gold line separates the first line from the rest. Show the surrounding charcoal panel and one small ordinary mounting screw in the background for scale. Landscape 4:3 composition, label centered and fully visible, straight-on mild angle. Soft even light, realistic paper and powder-coated metal textures. This is a generic educational illustration, not a real company asset label. No QR code, no barcodes, no URLs, no serial numbers other than DEMO-001, no logos, no products, no nicotine, no tobacco, no vape devices, no promotional claims, no watermark."
+    }
+  ]
+}

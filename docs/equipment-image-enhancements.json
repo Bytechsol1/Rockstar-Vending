@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-15",
+  "mode": "Built-in imagegen; referenced-image edits",
+  "assets": [
+    {
+      "name": "coil-guide",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. This is a conservative high-resolution restoration of the supplied existing website image, not a redesign. Increase real visual clarity, clean compression artifacts and jagged cutout edges, restore natural fine detail, and deliver a crisp approximately 2K image suitable for a high-density display. Preserve the exact composition, relative positions, proportions, perspective, colors, objects, and all legible text. Do not add new objects, logos, wording, decorative effects, invented technical details, or change the equipment design. No excessive sharpening halos or artificial blur. Edit target: supplied coil-size diagram. Keep the open black wall-mounted vending machine on the left and exactly three circular detail insets on the right. Change ONLY the mint/green annotation circle outlines and accompanying labels/leader lines to solid Rockstar brand yellow #FFC52C. Keep the actual product colors and gray machine hardware unchanged. Preserve these exact labels and their order: top '35mm coil' and 'with lifters' on two lines; middle '55mm coil'; bottom '45mm coil'. Make the letters crisp, clean, and readable with the existing placement. Preserve the full machine, three circles, and labels with no clipping. Preserve a genuinely transparent background, including between all objects; no black or white background baked into the image. Maintain the original nearly square aspect ratio.",
+      "source": "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/coil-guide.webp",
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-271cd087-319b-438c-82ed-621a6cac541d.png",
+      "savedFile": "public/images/machines/enhanced/coil-guide.webp",
+      "output": {
+        "width": 1254,
+        "height": 1254,
+        "hasAlpha": true,
+        "bytes": 390102
+      }
+    },
+    {
+      "name": "tin-lifter-installed",
+      "transparent": false,
+      "prompt": "Use case: precise-object-edit. This is a conservative high-resolution restoration of the supplied existing website image, not a redesign. Increase real visual clarity, clean compression artifacts and jagged cutout edges, restore natural fine detail, and deliver a crisp approximately 2K image suitable for a high-density display. Preserve the exact composition, relative positions, proportions, perspective, colors, objects, and all legible text. Do not add new objects, logos, wording, decorative effects, invented technical details, or change the equipment design. No excessive sharpening halos or artificial blur. Edit target: supplied wide photograph of three round nicotine pouch tins held by dispensing coils and metal tin-lifter adapters. Keep the same wide 1280:600 composition, all three tins in red, purple, and green, black coils, blue-gray metal hardware, and original lighting/color. Preserve the headline exactly 'Vending Elevated' and subtitle exactly 'Nicotine Pouch Adapter for Coil Vending Machines'. Preserve the product branding, strength labels, and visible nicotine warning text exactly as in the reference; do not invent alternative text. Focus on sharper readable print, clean hardware edges, and realistic metal texture. Do not crop, recolor the packaging, add a new background, or redesign this installation photo.",
+      "source": "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/tin-lifter-installed.webp",
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-73d4387d-1070-4e29-a424-7fe60b78da85.png",
+      "savedFile": "public/images/machines/enhanced/tin-lifter-installed.webp",
+      "output": {
+        "width": 1832,
+        "height": 859,
+        "hasAlpha": false,
+        "bytes": 442742
+      }
+    },
+    {
+      "name": "machine-lineup",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. This is a conservative high-resolution restoration of the supplied existing website image, not a redesign. Increase real visual clarity, clean compression artifacts and jagged cutout edges, restore natural fine detail, and deliver a crisp approximately 2K image suitable for a high-density display. Preserve the exact composition, relative positions, proportions, perspective, colors, objects, and all legible text. Do not add new objects, logos, wording, decorative effects, invented technical details, or change the equipment design. No excessive sharpening halos or artificial blur. Edit target: supplied lineup of three vending machine formats: tall wrapped tower at left, wrapped wall machine on pedestal in the middle, and black touchscreen wall cabinet at right. Preserve every machine, its product screen, colorful exterior graphics, text, dimensions, and arrangement. Reconstruct crisp edges and legible existing screen elements without changing what is displayed. Preserve the original 5:4 landscape aspect ratio and genuinely transparent background, including gaps between machines. No added floor, shadow panel, or scenic backdrop.",
+      "source": "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/machine-lineup.webp",
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-0ca0dbe7-3cf2-422a-ab99-d8d37b5e1080.png",
+      "savedFile": "public/images/machines/enhanced/machine-lineup.webp",
+      "output": {
+        "width": 1402,
+        "height": 1122,
+        "hasAlpha": true,
+        "bytes": 397008
+      }
+    },
+    {
+      "name": "machine-unboxing",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. This is a conservative high-resolution restoration of the supplied existing website image, not a redesign. Increase real visual clarity, clean compression artifacts and jagged cutout edges, restore natural fine detail, and deliver a crisp approximately 2K image suitable for a high-density display. Preserve the exact composition, relative positions, proportions, perspective, colors, objects, and all legible text. Do not add new objects, logos, wording, decorative effects, invented technical details, or change the equipment design. No excessive sharpening halos or artificial blur. Edit target: supplied adult man in black cap and black clothing unboxing equipment, with the large cardboard shipping box at left and touchscreen vending cabinet at right. Keep the same person's identity, face, expression, pose, hands, clothing, carton markings, packing foam, cabinet and screen content. Restore natural skin texture and fine clothing/cardboard detail; do not stylize the person. Preserve the original 5:4 landscape framing and genuinely transparent background. Do not invent any new text or packaging graphics.",
+      "source": "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/machine-unboxing.webp",
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-8f503ded-88b0-419a-814e-9b01fbab468b.png",
+      "savedFile": "public/images/machines/enhanced/machine-unboxing.webp",
+      "output": {
+        "width": 1402,
+        "height": 1122,
+        "hasAlpha": true,
+        "bytes": 317430
+      }
+    },
+    {
+      "name": "machine-configure",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. This is a conservative high-resolution restoration of the supplied existing website image, not a redesign. Increase real visual clarity, clean compression artifacts and jagged cutout edges, restore natural fine detail, and deliver a crisp approximately 2K image suitable for a high-density display. Preserve the exact composition, relative positions, proportions, perspective, colors, objects, and all legible text. Do not add new objects, logos, wording, decorative effects, invented technical details, or change the equipment design. No excessive sharpening halos or artificial blur. Edit target: supplied back/side view of an adult man in a dark blue top holding a smartphone beside an open wrapped vending machine. Preserve the same person, hairstyle, pose, hands, phone, phone interface, open cabinet, dispensing trays, products, and existing colorful wrap. Restore clear realistic metal, phone, fabric, and hair detail with clean natural edges. Preserve the original 5:4 landscape composition and genuinely transparent background; no new room or backdrop.",
+      "source": "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/machine-configure.webp",
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-a636a35b-5575-4ba2-946b-fd3a3e55ee72.png",
+      "savedFile": "public/images/machines/enhanced/machine-configure.webp",
+      "output": {
+        "width": 1402,
+        "height": 1122,
+        "hasAlpha": true,
+        "bytes": 380646
+      }
+    },
+    {
+      "name": "machine-live",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. This is a conservative high-resolution restoration of the supplied existing website image, not a redesign. Increase real visual clarity, clean compression artifacts and jagged cutout edges, restore natural fine detail, and deliver a crisp approximately 2K image suitable for a high-density display. Preserve the exact composition, relative positions, proportions, perspective, colors, objects, and all legible text. Do not add new objects, logos, wording, decorative effects, invented technical details, or change the equipment design. No excessive sharpening halos or artificial blur. Edit target: supplied smiling adult man holding two trading-card packs in front of an open wall-mounted vending machine. Preserve the same man's identity, face, expression, hands, two packs, black graphic shirt, jeans, machine contents and exterior graphics, and exact pose and arrangement. Improve realistic facial and material detail conservatively and clean the cutout edges. Preserve the original 5:4 landscape composition and genuinely transparent background; do not add scenery or change the products being held.",
+      "source": "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/machine-live.webp",
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-8023211f-1a84-4d71-a2ca-b39e9ee1ab29.png",
+      "savedFile": "public/images/machines/enhanced/machine-live.webp",
+      "output": {
+        "width": 1402,
+        "height": 1122,
+        "hasAlpha": true,
+        "bytes": 323886
+      }
+    }
+  ],
+  "delivery": {
+    "quality": 95,
+    "sharedCoilGuide": [
+      "Choose Your Configuration",
+      "Coil Sizing"
+    ],
+    "originalAssetsRetained": true
+  }
+}

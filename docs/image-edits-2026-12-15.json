@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-15",
+  "mode": "Built-in imagegen",
+  "backgroundColor": "#D5B36A",
+  "prompts": [
+    "Use case: precise-object-edit and compositing. Edit image 1, the wide venue photo. Image 2 is the exact Rockstar Vending logo to insert. Replace the existing woman with a clearly different fictional adult woman in her mid-30s, with shoulder-length curly brown hair and a plain dark blouse, no tattoos, naturally smiling while demonstrating the touchscreen. Retain the same pose and position, with a realistic hand pointing at the screen. Remove the entire NEVADA GOLD lettering and star emblem from the middle background cabinet. Replace that middle cabinet's illuminated sign panel with a clean black panel carrying the supplied ROCKSTAR VENDING logo, large, legible and perspective-matched. Use the exact supplied crown/palms/sunset/star logo, not a new wordmark. Preserve the foreground vending machine, its screen, camera angle, lighting and venue setting as closely as possible. Landscape 3:2 composition. No Nevada Gold or Naveda Gold text anywhere. No extra people, no annotation marks, no watermark. Photorealistic finished website hero photograph.",
+    "Use case: precise-object-edit. Asset type: existing vending machine catalog photograph. Change ONLY the flat mint-green backdrop and its ground surface to a uniform muted warm gold color #D5B36A. Keep the original ground shadow naturally visible against the gold. Preserve the entire machine EXACTLY as supplied: same silhouette, perspective, scale, location, cabinet colors, open or closed door state, hardware, screen graphics, text, products inside, and lighting. Do not recolor any green inside the machine or on its display. Do not redraw, redesign, simplify or move the machine. Do not add objects, labels, borders, branding or decorations. Keep the square framing. The only edit is replacing the mint-green background with warm gold.",
+    "Use case: precise-object-edit. Asset type: existing vending machine catalog photograph. Change ONLY the flat mint-green backdrop and its ground surface to a uniform muted warm gold color #D5B36A. Keep the original ground shadow naturally visible against the gold. Preserve the entire machine EXACTLY as supplied: same silhouette, perspective, scale, location, cabinet colors, open or closed door state, hardware, screen graphics, text, products inside, and lighting. Do not recolor any green inside the machine or on its display. Do not redraw, redesign, simplify or move the machine. Do not add objects, labels, borders, branding or decorations. Keep the square framing. The only edit is replacing the mint-green background with warm gold. Also change the visible background through the oval hole in the open door to the same warm gold; preserve the cyan machine panel itself.",
+    "Use case: precise-object-edit. Asset type: existing vending machine catalog photograph. Change ONLY the flat mint-green backdrop and its ground surface to a uniform muted warm gold color #D5B36A. Keep the original ground shadow naturally visible against the gold. Preserve the entire machine EXACTLY as supplied: same silhouette, perspective, scale, location, cabinet colors, open or closed door state, hardware, screen graphics, text, products inside, and lighting. Do not recolor any green inside the machine or on its display. Do not redraw, redesign, simplify or move the machine. Do not add objects, labels, borders, branding or decorations. Keep the square framing. The only edit is replacing the mint-green background with warm gold. This asset is scanner hardware, not a full vending machine. Preserve the hardware, existing icons, instructions, example card and any light beam; recolor only the mint backdrop including its visible areas inside the outlined ID icon.",
+    "Use case: precise-object-edit. Asset type: existing vending machine catalog photograph. Change ONLY the flat mint-green backdrop and its ground surface to a uniform muted warm gold color #D5B36A. Keep the original ground shadow naturally visible against the gold. Preserve the entire machine EXACTLY as supplied: same silhouette, perspective, scale, location, cabinet colors, open or closed door state, hardware, screen graphics, text, products inside, and lighting. Do not recolor any green inside the machine or on its display. Do not redraw, redesign, simplify or move the machine. Do not add objects, labels, borders, branding or decorations. Keep the square framing. The only edit is replacing the mint-green background with warm gold. This asset is a black metal adapter. Preserve all its contours, fastener holes and finish. Change any backdrop seen through holes to warm gold."
+  ],
+  "assets": [
+    {
+      "name": "hero-rockstar",
+      "inputs": [
+        "C:\\Users\\DELL LATITUDE\\OneDrive\\Desktop\\Rockstar Vending\\public\\images\\machines\\hero-machine.webp",
+        "C:\\Users\\DELL LATITUDE\\OneDrive\\Desktop\\Rockstar Vending\\public\\images\\rockstar-brand-reference.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-4677d3bb-d2b1-4dd9-bba1-57216bb19cac.png",
+      "savedFile": "public/images/machines/hero-rockstar.webp",
+      "promptIndex": 0
+    },
+    {
+      "name": "mini-wall",
+      "inputs": [
+        "C:\\Users\\DELL LATITUDE\\OneDrive\\Desktop\\Rockstar Vending\\public\\images\\machines\\mini-wall.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-45e29f4d-fbe8-4954-9e3c-f4bef3bb4d5b.png",
+      "savedFile": "public/images/machines/gold/mini-wall.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "mini-wall-detail",
+      "inputs": [
+        "C:\\Users\\DELL LATITUDE\\OneDrive\\Desktop\\Rockstar Vending\\public\\images\\machines\\mini-wall-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-439e7ba6-f282-45fe-9f32-15bccaf1c9dc.png",
+      "savedFile": "public/images/machines/gold/mini-wall-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "mega-wall-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/mega-wall-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-8e075616-bc05-4774-9123-1a446d9c5716.png",
+      "savedFile": "public/images/machines/gold/mega-wall-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "mega-wall",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/mega-wall.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-7750ba89-5cf2-40ec-97b9-fd8c395ce3d1.png",
+      "savedFile": "public/images/machines/gold/mega-wall.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "slim-wall",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/slim-wall.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-6f86e47e-c986-4adf-9397-6888c5e1825d.png",
+      "savedFile": "public/images/machines/gold/slim-wall.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "slim-wall-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/slim-wall-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-4b48ddf3-e807-442f-99e0-0800392a2936.png",
+      "savedFile": "public/images/machines/gold/slim-wall-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "weather-wall-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/weather-wall-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-5ea5dc48-dce5-4772-a01c-383d9c95846a.png",
+      "savedFile": "public/images/machines/gold/weather-wall-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "slim-tower",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/slim-tower.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-f189df80-25f3-43a9-8a71-a196881b5270.png",
+      "savedFile": "public/images/machines/gold/slim-tower.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "slim-tower-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/slim-tower-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-d16b25ac-9667-469a-a643-e9da6901edf9.png",
+      "savedFile": "public/images/machines/gold/slim-tower-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "weather-wall",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/weather-wall.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-53662194-3380-4b68-b0bd-990959a432a1.png",
+      "savedFile": "public/images/machines/gold/weather-wall.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "pedestal-stand-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/pedestal-stand-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-829c4d3b-f4d0-422e-b738-32780f9b7e69.png",
+      "savedFile": "public/images/machines/gold/pedestal-stand-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "pouch-stacker",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/pouch-stacker.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-767e2787-33ee-4938-8a24-fa88fd839b3c.png",
+      "savedFile": "public/images/machines/gold/pouch-stacker.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "pedestal-stand",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/pedestal-stand.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-d57f15f1-7260-4b99-8f44-7001eca61295.png",
+      "savedFile": "public/images/machines/gold/pedestal-stand.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "pouch-stacker-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/pouch-stacker-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-715a0861-e442-4384-9fff-8118fffe7282.png",
+      "savedFile": "public/images/machines/gold/pouch-stacker-detail.webp",
+      "promptIndex": 2
+    },
+    {
+      "name": "machine-wrap",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/machine-wrap.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-cc5eb4fa-d6e4-4f44-9be3-00da8463a5cb.png",
+      "savedFile": "public/images/machines/gold/machine-wrap.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "id-scanner",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/id-scanner.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-fa38c187-099e-4673-81b5-b7af294d085e.png",
+      "savedFile": "public/images/machines/gold/id-scanner.webp",
+      "promptIndex": 3
+    },
+    {
+      "name": "machine-wrap-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/machine-wrap-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-358476a2-81f6-4128-94ad-48eea9b8fd08.png",
+      "savedFile": "public/images/machines/gold/machine-wrap-detail.webp",
+      "promptIndex": 1
+    },
+    {
+      "name": "tin-lifter",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/tin-lifter.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-a799c629-1774-46e7-9a71-5d30b4b8142c.png",
+      "savedFile": "public/images/machines/gold/tin-lifter.webp",
+      "promptIndex": 4
+    },
+    {
+      "name": "id-scanner-detail",
+      "inputs": [
+        "C:/Users/DELL LATITUDE/OneDrive/Desktop/Rockstar Vending/public/images/machines/id-scanner-detail.webp"
+      ],
+      "generatedFile": "C:\\Users\\DELL LATITUDE\\.codex\\generated_images\\01a2669a-442f-7172-8d19-bae491f587f5\\exec-e9976a13-c82b-4778-9cda-69ae248bd37f.png",
+      "savedFile": "public/images/machines/gold/id-scanner-detail.webp",
+      "promptIndex": 3
+    }
+  ],
+  "unchanged": [
+    "public/images/machines/tin-lifter-detail.webp (blue installation photo, no mint backdrop)"
+  ],
+  "notes": "Original files are retained. Generated edits are optimized to WebP with Sharp; no programmatic recoloring is applied."
+}

@@ -1,0 +1,8 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Breadcrumbs, PageIntro } from "@/components/ui/shared";
+import { MachineCTA } from "@/components/ui/machine-sections";
+import { businessConfig } from "@/config/business";
+import { pageMetadata } from "@/lib/seo";
+export const metadata = pageMetadata("About Rockstar Vending", "Rockstar Vending sells touchscreen vending machines and related equipment for vape pods, nicotine pouches, and pod refills.", "/about");
+export default function AboutPage() { return <><Breadcrumbs items={[{label:"About"}]} /><PageIntro label="THIS IS ROCKSTAR VENDING" title="Machines with a presence." description="Touchscreen vending machines and equipment, with the Rockstar identity." /><section className="container about-layout"><div className="about-brand"><Image src={businessConfig.logo} alt="Rockstar Vending logo" width={700} height={700} sizes="(max-width:700px) 90vw,45vw" /></div><div><h2>Vending machines. Built around your setup.</h2><p>Rockstar Vending sells vending machines that dispense vape pods, nicotine pouches, and pod refills. Our equipment collection includes compact wall-mounted cabinets, full-height touchscreen towers, a dedicated pouch machine, and related accessories.</p><p>Explore the machine models, compare their dimensions and hardware, and contact us to discuss a configuration. Pedestal stands, custom exterior wraps, coil inserts, and optional ID scanners let you tailor compatible equipment to your space.</p><Link className="button button-gold" href="/machines">Explore the machines</Link><p><a className="text-link" href={businessConfig.instagram} target="_blank" rel="noopener noreferrer">Find @rockstarvending on Instagram ↗</a></p></div></section><MachineCTA /></>; }

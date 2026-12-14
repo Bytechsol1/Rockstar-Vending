@@ -1,0 +1,170 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "images": [
+        {
+          "source": "/images/machines/enhanced/machine-lineup.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 280,
+          "height": 224
+        },
+        {
+          "source": "/images/machines/enhanced/machine-unboxing.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 280,
+          "height": 224
+        },
+        {
+          "source": "/images/machines/enhanced/coil-guide.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 280,
+          "height": 224
+        },
+        {
+          "source": "/images/machines/enhanced/machine-configure.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 280,
+          "height": 224
+        },
+        {
+          "source": "/images/machines/enhanced/machine-live.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 280,
+          "height": 224
+        },
+        {
+          "source": "/images/machines/enhanced/coil-guide.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 580.953125,
+          "height": 360
+        },
+        {
+          "source": "/images/machines/enhanced/tin-lifter-installed.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 610,
+          "height": 348.5625
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "images": [
+        {
+          "source": "/images/machines/enhanced/machine-lineup.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 190,
+          "height": 152
+        },
+        {
+          "source": "/images/machines/enhanced/machine-unboxing.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 190,
+          "height": 152
+        },
+        {
+          "source": "/images/machines/enhanced/coil-guide.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 190,
+          "height": 152
+        },
+        {
+          "source": "/images/machines/enhanced/machine-configure.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 190,
+          "height": 152
+        },
+        {
+          "source": "/images/machines/enhanced/machine-live.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 190,
+          "height": 152
+        },
+        {
+          "source": "/images/machines/enhanced/coil-guide.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 720,
+          "height": 330
+        },
+        {
+          "source": "/images/machines/enhanced/tin-lifter-installed.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 720,
+          "height": 411.421875
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "images": [
+        {
+          "source": "/images/machines/enhanced/machine-lineup.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 210,
+          "height": 168
+        },
+        {
+          "source": "/images/machines/enhanced/machine-unboxing.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 210,
+          "height": 168
+        },
+        {
+          "source": "/images/machines/enhanced/coil-guide.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 210,
+          "height": 168
+        },
+        {
+          "source": "/images/machines/enhanced/machine-configure.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 210,
+          "height": 168
+        },
+        {
+          "source": "/images/machines/enhanced/machine-live.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 210,
+          "height": 168
+        },
+        {
+          "source": "/images/machines/enhanced/coil-guide.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 358,
+          "height": 285
+        },
+        {
+          "source": "/images/machines/enhanced/tin-lifter-installed.webp",
+          "quality": "95",
+          "loaded": true,
+          "width": 358,
+          "height": 204.5625
+        }
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

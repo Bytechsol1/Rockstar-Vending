@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { Eyebrow } from "@/components/ui/shared";
+export default function NotFound() { return <section className="container not-found"><Eyebrow>404 · PAGE NOT FOUND</Eyebrow><h1>A quick detour.</h1><p>This page is not available. Company information and customer support are one click away.</p><div className="button-row"><Link href="/" className="button button-dark">Return home</Link><Link href="/support" className="text-link">Customer support</Link></div></section>; }
